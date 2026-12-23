@@ -23,3 +23,4 @@ npm run dev
 - 7-o‘yin massivga qo‘shilgan; `map()` qatori o‘zgartirilmagan.
 - Dizayn responsive: telefon, planshet va kompyuter ekranlariga moslashadi.
 # react-game
+# react-game
